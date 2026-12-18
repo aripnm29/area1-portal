@@ -1,0 +1,12 @@
+{
+  "name": "infranexia-area1-portal-assets",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Locally served browser assets for the InfraNexia Area 1 Django portal",
+  "dependencies": {
+    "@fontsource/inter": "5.3.2",
+    "bootstrap": "5.3.9",
+    "chart.js": "4.6.1",
+    "lucide": "1.94.0"
+  }
+}
